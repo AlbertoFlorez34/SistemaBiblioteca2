@@ -1,0 +1,6 @@
+@ApiModuloUsuario_HostAddress = http://localhost:5229
+
+GET {{ApiModuloUsuario_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
