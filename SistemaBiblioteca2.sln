@@ -9,6 +9,8 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ApiModuloPrestamo", "ApiMod
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ApiModuloUsuario", "ApiModuloUsuario\ApiModuloUsuario.csproj", "{37DDC05A-8B32-43E7-9544-248859BBCA65}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ApiModuloLibro", "ApiModuloLibro\ApiModuloLibro.csproj", "{7B09281C-D29B-4E91-8BE5-3463703D4BBE}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -27,6 +29,10 @@ Global
 		{37DDC05A-8B32-43E7-9544-248859BBCA65}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{37DDC05A-8B32-43E7-9544-248859BBCA65}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{37DDC05A-8B32-43E7-9544-248859BBCA65}.Release|Any CPU.Build.0 = Release|Any CPU
+		{7B09281C-D29B-4E91-8BE5-3463703D4BBE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7B09281C-D29B-4E91-8BE5-3463703D4BBE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7B09281C-D29B-4E91-8BE5-3463703D4BBE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7B09281C-D29B-4E91-8BE5-3463703D4BBE}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
